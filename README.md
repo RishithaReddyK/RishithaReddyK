@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/RishithaReddyK"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Rishitha%20Reddy&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=CSE%20Student%20%&descSize=24&descAlignY=64" width="100%" alt="Rishitha Reddy, CSE Student" /></a>
+  <a href="https://github.com/RishithaReddyK"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Rishitha%20Kosanam&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=CSE%20Student%20%&descSize=24&descAlignY=64" width="100%" alt="Rishitha Reddy, CSE Student" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+Hi,+I'm+Rishitha.;%3E+I+build+with+code.;%3E+open+to+internships." width="100%" alt="Hi, I'm Rishitha. I build with code. Open to internships." />
 </p>
  
